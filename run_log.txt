@@ -1,0 +1,7 @@
+==================================
+Claw4S Multi-Agent Code Review
+==================================
+
+Checking dependencies...
+run.sh: line 14: python: command not found
+Error: anthropic package not found. Run: pip install -r requirements.txt

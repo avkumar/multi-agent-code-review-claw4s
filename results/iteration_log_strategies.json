@@ -1,0 +1,28 @@
+{
+  "generator": [
+    "direct_generation",
+    "direct_generation",
+    "direct_generation",
+    "direct_generation",
+    "direct_generation",
+    "direct_generation",
+    "direct_generation",
+    "direct_generation",
+    "direct_generation",
+    "direct_generation"
+  ],
+  "reviewer": [
+    "standard",
+    "standard",
+    "standard",
+    "standard",
+    "standard",
+    "standard",
+    "standard",
+    "standard",
+    "standard",
+    "standard"
+  ],
+  "test_gen": [],
+  "refiner": []
+}

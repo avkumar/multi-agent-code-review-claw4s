@@ -1,0 +1,18 @@
+{
+  "generator": {
+    "strategy": "direct_generation",
+    "best_pass_rate": 1.0
+  },
+  "reviewer": {
+    "strategy": "standard",
+    "best_pass_rate": 0
+  },
+  "test_gen": {
+    "strategy": "basic",
+    "best_pass_rate": 0
+  },
+  "refiner": {
+    "strategy": "feedback_driven",
+    "best_pass_rate": 0
+  }
+}
